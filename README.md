@@ -1,4 +1,4 @@
-# Cyclistic Bike-Share Anayolysis
+# Cyclistic Bike-Share Analysis
 
 ## Project Overview
 
